@@ -7,7 +7,7 @@
    "creature": {
     "name": "Cervo Selvagem",
     "hp": 48,
-    "dmg": 5,
+    "dmg": 4,
     "xp": 14,
     "goldMin": 3,
     "goldMax": 5
@@ -29,8 +29,8 @@
    "levelReq": 8,
    "creature": {
     "name": "Lobo da Névoa",
-    "hp": 242,
-    "dmg": 20,
+    "hp": 290,
+    "dmg": 16,
     "xp": 32,
     "goldMin": 19,
     "goldMax": 33
@@ -52,8 +52,8 @@
    "levelReq": 18,
    "creature": {
     "name": "Sapo Venenoso Gigante",
-    "hp": 744,
-    "dmg": 54,
+    "hp": 1637,
+    "dmg": 43,
     "xp": 45,
     "goldMin": 59,
     "goldMax": 104
@@ -75,8 +75,8 @@
    "levelReq": 30,
    "creature": {
     "name": "Golem de Pedra",
-    "hp": 1665,
-    "dmg": 107,
+    "hp": 5328,
+    "dmg": 86,
     "xp": 85,
     "goldMin": 143,
     "goldMax": 255
@@ -98,8 +98,8 @@
    "levelReq": 45,
    "creature": {
     "name": "Esqueleto Guerreiro",
-    "hp": 3273,
-    "dmg": 193,
+    "hp": 12765,
+    "dmg": 154,
     "xp": 150,
     "goldMin": 316,
     "goldMax": 561
@@ -121,8 +121,8 @@
    "levelReq": 65,
    "creature": {
     "name": "Yeti do Vale",
-    "hp": 6166,
-    "dmg": 333,
+    "hp": 24047,
+    "dmg": 266,
     "xp": 235,
     "goldMin": 593,
     "goldMax": 1054
@@ -137,6 +137,98 @@
     9000
    ],
    "flavor": "No topo do vale, o frio guarda cristais que valem uma fortuna no mercado."
+  },
+  {
+   "id": "cavernas-de-cristal",
+   "name": "Cavernas de Cristal",
+   "levelReq": 80,
+   "creature": {
+    "name": "Aranha de Cristal",
+    "hp": 34000,
+    "dmg": 450,
+    "xp": 471,
+    "goldMin": 895,
+    "goldMax": 1601
+   },
+   "material": {
+    "name": "Seda de Cristal",
+    "dropChance": 0.13
+   },
+   "bestiaryStages": [
+    400,
+    2400,
+    12000
+   ],
+   "flavor": "Cada estalactite guarda uma viúva de cristal esperando o reflexo da party passar."
+  },
+  {
+   "id": "ninho-dos-dragoes",
+   "name": "Ninho dos Dragões",
+   "levelReq": 95,
+   "creature": {
+    "name": "Dragão de Cinzas",
+    "hp": 46000,
+    "dmg": 580,
+    "xp": 644,
+    "goldMin": 1209,
+    "goldMax": 2151
+   },
+   "material": {
+    "name": "Escama de Dragão",
+    "dropChance": 0.11
+   },
+   "bestiaryStages": [
+    500,
+    3000,
+    15000
+   ],
+   "flavor": "O ninho inteiro respira fumaça: aqui, até o silêncio tem cheiro de escama queimada."
+  },
+  {
+   "id": "castelo-vampirico",
+   "name": "Castelo Vampírico",
+   "levelReq": 110,
+   "creature": {
+    "name": "Vampiro Nobre",
+    "hp": 58500,
+    "dmg": 720,
+    "xp": 848,
+    "goldMin": 1523,
+    "goldMax": 2716
+   },
+   "material": {
+    "name": "Pó de Vampiro",
+    "dropChance": 0.1
+   },
+   "bestiaryStages": [
+    650,
+    3900,
+    19500
+   ],
+   "flavor": "Nos corredores do castelo, os relógios pararam — só o sangue da party ainda marca as horas."
+  },
+  {
+   "id": "abismo-demoniaco",
+   "name": "Abismo Demoníaco",
+   "levelReq": 130,
+   "creature": {
+    "name": "Demônio do Abismo",
+    "hp": 76000,
+    "dmg": 920,
+    "xp": 1130,
+    "goldMin": 2010,
+    "goldMax": 3564
+   },
+   "material": {
+    "name": "Chifre de Demônio",
+    "dropChance": 0.09
+   },
+   "bestiaryStages": [
+    800,
+    4800,
+    24000
+   ],
+   "flavor": "No fundo do mundo, até as sombras queimam — e os demônios chamam isso de lar."
   }
  ],
  "bosses": [
@@ -199,6 +291,46 @@
    "goldMin": 132820,
    "goldMax": 221360,
    "flavor": "O wyrm mais velho do Pico Congelado, dormindo sobre um tesouro de cristais."
+  },
+  {
+   "id": "brogthor-mamute-ancestral",
+   "name": "Brogthor, o Mamute Ancestral",
+   "levelReq": 88,
+   "hp": 318000,
+   "dmg": 570,
+   "goldMin": 262237,
+   "goldMax": 437057,
+   "flavor": "Ele já era velho quando as runas caíram no vale; cada pisada dele enterra uma era."
+  },
+  {
+   "id": "ignisvar-senhor-dos-dragoes",
+   "name": "Ignisvar, o Senhor dos Dragões",
+   "levelReq": 102,
+   "hp": 419000,
+   "dmg": 695,
+   "goldMin": 347143,
+   "goldMax": 578576,
+   "flavor": "Todos os dragões do ninho baixam a cabeça quando a sombra dele cobre o céu."
+  },
+  {
+   "id": "mordrek-lich-supremo",
+   "name": "Mordrek, o Lich Supremo",
+   "levelReq": 118,
+   "hp": 550000,
+   "dmg": 850,
+   "goldMin": 457875,
+   "goldMax": 763130,
+   "flavor": "Recusou a sepultura, o céu e o inferno — e agora cobra aluguel dos três."
+  },
+  {
+   "id": "vespera-rainha-do-gelo-eterno",
+   "name": "Vespera, a Rainha do Gelo Eterno",
+   "levelReq": 140,
+   "hp": 757000,
+   "dmg": 1070,
+   "goldMin": 633605,
+   "goldMax": 1055998,
+   "flavor": "O frio dela não mata de uma vez: congela o tempo e espera a party desistir de respirar."
   }
  ],
  "items": [
@@ -411,6 +543,132 @@
    "slot": "ring",
    "levelReq": 65,
    "basePower": 224
+  },
+  {
+   "id": "weapon-85",
+   "name": "Ferrão de Cristal",
+   "slot": "weapon",
+   "levelReq": 85,
+   "basePower": 820
+  },
+  {
+   "id": "armor-85",
+   "name": "Placas de Quitina Cristalina",
+   "slot": "armor",
+   "levelReq": 85,
+   "basePower": 670
+  },
+  {
+   "id": "helmet-85",
+   "name": "Elmo de Facetas Prismáticas",
+   "slot": "helmet",
+   "levelReq": 85,
+   "basePower": 510
+  },
+  {
+   "id": "boots-85",
+   "name": "Botas da Viúva de Cristal",
+   "slot": "boots",
+   "levelReq": 85,
+   "basePower": 370
+  },
+  {
+   "id": "amulet-85",
+   "name": "Olho da Aranha de Cristal",
+   "slot": "amulet",
+   "levelReq": 85,
+   "basePower": 425
+  },
+  {
+   "id": "ring-85",
+   "name": "Aro de Cristal Vivo",
+   "slot": "ring",
+   "levelReq": 85,
+   "basePower": 330
+  },
+  {
+   "id": "weapon-100",
+   "name": "Gládio de Magma Condensado",
+   "slot": "weapon",
+   "levelReq": 100,
+   "basePower": 1040
+  },
+  {
+   "id": "armor-100",
+   "name": "Couraça de Escamas Ígneas",
+   "slot": "armor",
+   "levelReq": 100,
+   "basePower": 855
+  },
+  {
+   "id": "helmet-100",
+   "name": "Visor de Chamas Fósseis",
+   "slot": "helmet",
+   "levelReq": 100,
+   "basePower": 645
+  },
+  {
+   "id": "boots-100",
+   "name": "Grevas de Obsidiana",
+   "slot": "boots",
+   "levelReq": 100,
+   "basePower": 470
+  },
+  {
+   "id": "amulet-100",
+   "name": "Pingente do Coração Dracônico",
+   "slot": "amulet",
+   "levelReq": 100,
+   "basePower": 540
+  },
+  {
+   "id": "ring-100",
+   "name": "Anel da Chama Primordial",
+   "slot": "ring",
+   "levelReq": 100,
+   "basePower": 415
+  },
+  {
+   "id": "weapon-130",
+   "name": "Devorador de Almas",
+   "slot": "weapon",
+   "levelReq": 130,
+   "basePower": 1560
+  },
+  {
+   "id": "armor-130",
+   "name": "Carapaça do Abismo",
+   "slot": "armor",
+   "levelReq": 130,
+   "basePower": 1280
+  },
+  {
+   "id": "helmet-130",
+   "name": "Diadema Sangrento",
+   "slot": "helmet",
+   "levelReq": 130,
+   "basePower": 965
+  },
+  {
+   "id": "boots-130",
+   "name": "Botas da Ruína Eterna",
+   "slot": "boots",
+   "levelReq": 130,
+   "basePower": 700
+  },
+  {
+   "id": "amulet-130",
+   "name": "Relicário de Almas Penadas",
+   "slot": "amulet",
+   "levelReq": 130,
+   "basePower": 810
+  },
+  {
+   "id": "ring-130",
+   "name": "Anel do Pacto Demoníaco",
+   "slot": "ring",
+   "levelReq": 130,
+   "basePower": 625
   }
  ],
  "affixes": [
@@ -487,48 +745,212 @@
  ],
  "vocations": [
   {
-   "id": "guardiao",
-   "name": "Guardião",
-   "role": "tanque",
-   "baseHp": 240,
-   "baseDmg": 11,
-   "atkSpeed": 0.9,
-   "flavor": "Muralha intransponível do vale: espada, escudo e pura determinação.",
-   "skillName": "Bastião de Aço",
-   "skillDesc": "Provoca todas as criaturas e ganha +40% de defesa por 6s, absorvendo o dano da party."
-  },
-  {
-   "id": "cacador",
-   "name": "Caçador",
-   "role": "dano físico",
-   "baseHp": 150,
-   "baseDmg": 16,
-   "atkSpeed": 1.15,
-   "flavor": "Rastreador implacável de arco rúnico que nunca perde o alvo de vista.",
-   "skillName": "Tiro Certeiro",
-   "skillDesc": "Dispara uma flecha perfurante causando 250% de dano físico no alvo principal."
-  },
-  {
-   "id": "arcanista",
-   "name": "Arcanista",
-   "role": "dano mágico em área",
-   "baseHp": 125,
-   "baseDmg": 21,
-   "atkSpeed": 0.8,
-   "flavor": "Mestre das runas de fogo, gelo e raio que consome hordas inteiras.",
-   "skillName": "Chuva de Meteoros Rúnicos",
-   "skillDesc": "Invoca uma chuva de meteoros causando 180% de dano mágico em todos os inimigos."
-  },
-  {
-   "id": "xama",
-   "name": "Xamã",
-   "role": "suporte/cura",
-   "baseHp": 170,
+   "id": "knight",
+   "name": "Knight",
+   "role": "tanque melee",
+   "baseHp": 260,
    "baseDmg": 12,
+   "atkSpeed": 0.9,
+   "baseMana": 120,
+   "manaRegen": 3,
+   "flavor": "Espada, escudo e a parede que separa a party da morte.",
+   "spells": [
+    {
+     "id": "exori",
+     "name": "Exori",
+     "words": "exori",
+     "type": "aoe",
+     "element": "physical",
+     "mana": 60,
+     "cooldown": 6,
+     "power": 1.2,
+     "fx": "fx_5",
+     "icon": "item_sword",
+     "desc": "Golpe giratório que acerta todas as criaturas ao redor."
+    },
+    {
+     "id": "exeta-res",
+     "name": "Exeta Res",
+     "words": "exeta res",
+     "type": "taunt",
+     "element": "physical",
+     "mana": 40,
+     "cooldown": 14,
+     "power": 0,
+     "fx": "fx_3",
+     "icon": "item_wooden_shield",
+     "desc": "Provoca todas as criaturas e ganha +25% de defesa por 6s."
+    },
+    {
+     "id": "exura-ico",
+     "name": "Exura Ico",
+     "words": "exura ico",
+     "type": "selfHeal",
+     "element": "heal",
+     "mana": 70,
+     "cooldown": 16,
+     "power": 2.2,
+     "fx": "fx_17",
+     "icon": "item_health_potion",
+     "desc": "Cura forte em si mesmo, na raça."
+    }
+   ]
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin",
+   "role": "distance / holy",
+   "baseHp": 175,
+   "baseDmg": 17,
+   "atkSpeed": 1.15,
+   "baseMana": 220,
+   "manaRegen": 4.5,
+   "flavor": "Flechas abençoadas e fé que queima os mortos-vivos.",
+   "spells": [
+    {
+     "id": "exori-con",
+     "name": "Exori Con",
+     "words": "exori con",
+     "type": "single",
+     "element": "physical",
+     "mana": 90,
+     "cooldown": 9,
+     "power": 2.6,
+     "fx": "fx_5",
+     "icon": "item_bow",
+     "desc": "Tiro concentrado de dano brutal num alvo só."
+    },
+    {
+     "id": "exevo-mas-san",
+     "name": "Exevo Mas San",
+     "words": "exevo mas san",
+     "type": "aoe",
+     "element": "holy",
+     "mana": 140,
+     "cooldown": 16,
+     "power": 1.5,
+     "fx": "fx_8",
+     "icon": "item_rune_uh",
+     "desc": "Divine Caldera: explosão sagrada em todas as criaturas."
+    },
+    {
+     "id": "exura-san",
+     "name": "Exura San",
+     "words": "exura san",
+     "type": "heal",
+     "element": "heal",
+     "mana": 100,
+     "cooldown": 12,
+     "power": 3.0,
+     "fx": "fx_8",
+     "icon": "item_great_health_potion",
+     "desc": "Cura o aliado mais ferido com luz sagrada."
+    }
+   ]
+  },
+  {
+   "id": "druid",
+   "name": "Druid",
+   "role": "healer gelo/terra",
+   "baseHp": 150,
+   "baseDmg": 13,
    "atkSpeed": 1.0,
-   "flavor": "Canalizador dos espíritos do vale que restaura e fortalece a party.",
-   "skillName": "Bênção Ancestral",
-   "skillDesc": "Cura todos os aliados em 35% da vida máxima e concede +15% de velocidade por 5s."
+   "baseMana": 340,
+   "manaRegen": 7,
+   "flavor": "A natureza cura quem ela escolhe — e congela o resto.",
+   "spells": [
+    {
+     "id": "exura-gran-mas-res",
+     "name": "Exura Gran Mas Res",
+     "words": "exura gran mas res",
+     "type": "healParty",
+     "element": "heal",
+     "mana": 160,
+     "cooldown": 18,
+     "power": 2.0,
+     "fx": "fx_17",
+     "icon": "item_rod",
+     "desc": "Cura a party inteira de uma vez."
+    },
+    {
+     "id": "avalanche",
+     "name": "Avalanche",
+     "words": "exevo frigo hur",
+     "type": "aoe",
+     "element": "ice",
+     "mana": 130,
+     "cooldown": 11,
+     "power": 1.65,
+     "fx": "fx_54",
+     "icon": "item_gem_blue",
+     "desc": "Chuva de gelo sobre todas as criaturas."
+    },
+    {
+     "id": "exevo-tera-hur",
+     "name": "Exevo Tera Hur",
+     "words": "exevo tera hur",
+     "type": "aoe",
+     "element": "earth",
+     "mana": 90,
+     "cooldown": 8,
+     "power": 1.3,
+     "fx": "fx_55",
+     "icon": "item_gem_green",
+     "desc": "Onda de terra que varre o lure."
+    }
+   ]
+  },
+  {
+   "id": "sorcerer",
+   "name": "Sorcerer",
+   "role": "dano fogo/energia em área",
+   "baseHp": 135,
+   "baseDmg": 22,
+   "atkSpeed": 0.8,
+   "baseMana": 380,
+   "manaRegen": 8,
+   "flavor": "O AoE satisfatório: fogo, energia e nada de pé no fim.",
+   "spells": [
+    {
+     "id": "exevo-gran-mas-vis",
+     "name": "Exevo Gran Mas Vis",
+     "words": "exevo gran mas vis",
+     "type": "aoe",
+     "element": "energy",
+     "mana": 350,
+     "cooldown": 45,
+     "power": 3.4,
+     "fx": "fx_11",
+     "icon": "item_wand_vortex",
+     "desc": "UE: a explosão de energia que apaga o lure inteiro."
+    },
+    {
+     "id": "exevo-vis-hur",
+     "name": "Exevo Vis Hur",
+     "words": "exevo vis hur",
+     "type": "aoe",
+     "element": "energy",
+     "mana": 140,
+     "cooldown": 10,
+     "power": 1.5,
+     "fx": "fx_12",
+     "icon": "item_wand_inferno",
+     "desc": "Onda de energia em todas as criaturas."
+    },
+    {
+     "id": "exura-vita",
+     "name": "Exura Vita",
+     "words": "exura vita",
+     "type": "selfHeal",
+     "element": "heal",
+     "mana": 130,
+     "cooldown": 18,
+     "power": 3.4,
+     "fx": "fx_17",
+     "icon": "item_mana_potion",
+     "desc": "Cura própria fortíssima pra sobreviver ao lure."
+    }
+   ]
   }
  ],
  "dailyRewards": [
@@ -688,73 +1110,127 @@
    "id": "mission-01",
    "text": "Derrote 250 criaturas em hunts.",
    "target": 250,
-   "rewardGold": 5000
+   "rewardGold": 5000,
+   "counter": "kills"
   },
   {
    "id": "mission-02",
    "text": "Derrote 600 criaturas em hunts.",
    "target": 600,
-   "rewardGold": 11000
+   "rewardGold": 11000,
+   "counter": "kills"
   },
   {
    "id": "mission-03",
    "text": "Vença 1 boss da fila diária.",
    "target": 1,
-   "rewardGold": 4000
+   "rewardGold": 4000,
+   "counter": "bossWins"
   },
   {
    "id": "mission-04",
    "text": "Vença 3 bosses da fila diária.",
    "target": 3,
-   "rewardGold": 9000
+   "rewardGold": 9000,
+   "counter": "bossWins"
   },
   {
    "id": "mission-05",
    "text": "Refine 1 equipamento.",
    "target": 1,
-   "rewardGold": 3500
+   "rewardGold": 3500,
+   "counter": "refines"
   },
   {
    "id": "mission-06",
    "text": "Refine 3 equipamentos.",
    "target": 3,
-   "rewardGold": 8000
+   "rewardGold": 8000,
+   "counter": "refines"
   },
   {
    "id": "mission-07",
    "text": "Venda 1 item no mercado.",
    "target": 1,
-   "rewardGold": 3000
+   "rewardGold": 3000,
+   "counter": "marketSells"
   },
   {
    "id": "mission-08",
    "text": "Compre 1 item ou material no mercado.",
    "target": 1,
-   "rewardGold": 3000
+   "rewardGold": 3000,
+   "counter": "marketBuys"
   },
   {
    "id": "mission-09",
    "text": "Colete 40 materiais de hunt.",
    "target": 40,
-   "rewardGold": 4500
+   "rewardGold": 4500,
+   "counter": "materials"
   },
   {
    "id": "mission-10",
    "text": "Colete 5.000 de gold em hunts.",
    "target": 5000,
-   "rewardGold": 2500
+   "rewardGold": 2500,
+   "counter": "goldHunt"
   },
   {
    "id": "mission-11",
    "text": "Liste 1 item no mercado por Runas.",
    "target": 1,
-   "rewardGold": 5000
+   "rewardGold": 5000,
+   "counter": "runaListings"
   },
   {
    "id": "mission-12",
    "text": "Complete 1 estágio de bestiário.",
    "target": 1,
-   "rewardGold": 7000
+   "rewardGold": 7000,
+   "counter": "bestiaryStages"
+  },
+  {
+   "id": "mission-13",
+   "text": "Lance 100 magias.",
+   "target": 100,
+   "rewardGold": 15000,
+   "counter": "spellsCast"
+  },
+  {
+   "id": "mission-14",
+   "text": "Faça 1 Forge.",
+   "target": 1,
+   "rewardGold": 20000,
+   "counter": "forges"
+  },
+  {
+   "id": "mission-15",
+   "text": "Aplique 1 Imbuement.",
+   "target": 1,
+   "rewardGold": 20000,
+   "counter": "imbuements"
+  },
+  {
+   "id": "mission-16",
+   "text": "Derrote 500 criaturas da sua Prey.",
+   "target": 500,
+   "rewardGold": 60000,
+   "counter": "preyKills"
+  },
+  {
+   "id": "mission-17",
+   "text": "Vença 10 bosses.",
+   "target": 10,
+   "rewardGold": 120000,
+   "counter": "bossWins"
+  },
+  {
+   "id": "mission-18",
+   "text": "Derrote 10.000 criaturas em hunts.",
+   "target": 10000,
+   "rewardGold": 250000,
+   "counter": "kills"
   }
  ]
 }
