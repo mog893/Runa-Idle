@@ -1,0 +1,760 @@
+{
+ "hunts": [
+  {
+   "id": "campos-do-vale",
+   "name": "Campos do Vale",
+   "levelReq": 1,
+   "creature": {
+    "name": "Cervo Selvagem",
+    "hp": 48,
+    "dmg": 5,
+    "xp": 14,
+    "goldMin": 3,
+    "goldMax": 5
+   },
+   "material": {
+    "name": "Couro Grosso",
+    "dropChance": 0.35
+   },
+   "bestiaryStages": [
+    50,
+    250,
+    1000
+   ],
+   "flavor": "Grama alta e runas enterradas: os cervos do vale ficaram grandes, bravos e valiosos."
+  },
+  {
+   "id": "bosque-sombrio",
+   "name": "Bosque Sombrio",
+   "levelReq": 8,
+   "creature": {
+    "name": "Lobo da Névoa",
+    "hp": 242,
+    "dmg": 20,
+    "xp": 32,
+    "goldMin": 19,
+    "goldMax": 33
+   },
+   "material": {
+    "name": "Presa de Lobo",
+    "dropChance": 0.3
+   },
+   "bestiaryStages": [
+    75,
+    400,
+    1500
+   ],
+   "flavor": "A névoa do bosque não é neblina comum — ela caça junto com os lobos."
+  },
+  {
+   "id": "pantano-podre",
+   "name": "Pântano Podre",
+   "levelReq": 18,
+   "creature": {
+    "name": "Sapo Venenoso Gigante",
+    "hp": 744,
+    "dmg": 54,
+    "xp": 45,
+    "goldMin": 59,
+    "goldMax": 104
+   },
+   "material": {
+    "name": "Glândula Venenosa",
+    "dropChance": 0.26
+   },
+   "bestiaryStages": [
+    100,
+    600,
+    2500
+   ],
+   "flavor": "O lodo borbulha com veneno e energia rúnica; os sapos daqui cospem os dois."
+  },
+  {
+   "id": "mina-abandonada",
+   "name": "Mina Abandonada",
+   "levelReq": 30,
+   "creature": {
+    "name": "Golem de Pedra",
+    "hp": 1665,
+    "dmg": 107,
+    "xp": 85,
+    "goldMin": 143,
+    "goldMax": 255
+   },
+   "material": {
+    "name": "Minério Rúnico",
+    "dropChance": 0.22
+   },
+   "bestiaryStages": [
+    150,
+    900,
+    4000
+   ],
+   "flavor": "Os mineiros fugiram há décadas. Os golems que as runas acordaram, não."
+  },
+  {
+   "id": "cripta-dos-caidos",
+   "name": "Cripta dos Caídos",
+   "levelReq": 45,
+   "creature": {
+    "name": "Esqueleto Guerreiro",
+    "hp": 3273,
+    "dmg": 193,
+    "xp": 150,
+    "goldMin": 316,
+    "goldMax": 561
+   },
+   "material": {
+    "name": "Osso Ancestral",
+    "dropChance": 0.18
+   },
+   "bestiaryStages": [
+    200,
+    1200,
+    6000
+   ],
+   "flavor": "Heróis de outra era marcham de novo sob a luz das runas — e não aceitam visitas."
+  },
+  {
+   "id": "pico-congelado",
+   "name": "Pico Congelado",
+   "levelReq": 65,
+   "creature": {
+    "name": "Yeti do Vale",
+    "hp": 6166,
+    "dmg": 333,
+    "xp": 235,
+    "goldMin": 593,
+    "goldMax": 1054
+   },
+   "material": {
+    "name": "Cristal de Gelo",
+    "dropChance": 0.15
+   },
+   "bestiaryStages": [
+    300,
+    1800,
+    9000
+   ],
+   "flavor": "No topo do vale, o frio guarda cristais que valem uma fortuna no mercado."
+  }
+ ],
+ "bosses": [
+  {
+   "id": "gorgor-javali-colossal",
+   "name": "Gorgor, o Senhor da Guerra",
+   "levelReq": 12,
+   "hp": 6500,
+   "dmg": 38,
+   "goldMin": 3790,
+   "goldMax": 6320,
+   "flavor": "O warlord orc que tomou os Campos do Vale na força da lâmina e das runas."
+  },
+  {
+   "id": "vesska-alfa-da-nevoa",
+   "name": "Vesska, a Viúva da Névoa",
+   "levelReq": 20,
+   "hp": 13000,
+   "dmg": 75,
+   "goldMin": 10010,
+   "goldMax": 16680,
+   "flavor": "A aranha colossal que tece a névoa do bosque e espera a party inteira cair na teia."
+  },
+  {
+   "id": "gorbul-devorador-de-lodo",
+   "name": "Gorbul, a Hidra do Lodo",
+   "levelReq": 32,
+   "hp": 36000,
+   "dmg": 140,
+   "goldMin": 24440,
+   "goldMax": 40730,
+   "flavor": "Três cabeças, um só apetite: o lodo rúnico do pântano ganhou vida e fome."
+  },
+  {
+   "id": "tharnok-tita-de-pedra-runica",
+   "name": "Tharnok, o Titã de Pedra Rúnica",
+   "levelReq": 45,
+   "hp": 78000,
+   "dmg": 230,
+   "goldMin": 46710,
+   "goldMax": 77840,
+   "flavor": "A montanha que aprendeu a andar. Cada passo dele racha a mina inteira."
+  },
+  {
+   "id": "malakor-rei-sem-alma",
+   "name": "Malakor, o Rei Sem Alma",
+   "levelReq": 60,
+   "hp": 125000,
+   "dmg": 340,
+   "goldMin": 80680,
+   "goldMax": 134470,
+   "flavor": "O rei que trocou a alma por runas e agora comanda os caídos da cripta."
+  },
+  {
+   "id": "kryos-furia-das-neves",
+   "name": "Kryos, o Wyrm Ancião",
+   "levelReq": 78,
+   "hp": 185000,
+   "dmg": 480,
+   "goldMin": 132820,
+   "goldMax": 221360,
+   "flavor": "O wyrm mais velho do Pico Congelado, dormindo sobre um tesouro de cristais."
+  }
+ ],
+ "items": [
+  {
+   "id": "weapon-1",
+   "name": "Adaga de Faísca",
+   "slot": "weapon",
+   "levelReq": 1,
+   "basePower": 10
+  },
+  {
+   "id": "weapon-10",
+   "name": "Lança de Cinzas",
+   "slot": "weapon",
+   "levelReq": 10,
+   "basePower": 42
+  },
+  {
+   "id": "weapon-25",
+   "name": "Foice de Ferro Sombrio",
+   "slot": "weapon",
+   "levelReq": 25,
+   "basePower": 130
+  },
+  {
+   "id": "weapon-45",
+   "name": "Lâmina do Sol Oculto",
+   "slot": "weapon",
+   "levelReq": 45,
+   "basePower": 300
+  },
+  {
+   "id": "weapon-65",
+   "name": "Ceifadora de Runas",
+   "slot": "weapon",
+   "levelReq": 65,
+   "basePower": 560
+  },
+  {
+   "id": "armor-1",
+   "name": "Túnica de Linho",
+   "slot": "armor",
+   "levelReq": 1,
+   "basePower": 8
+  },
+  {
+   "id": "armor-10",
+   "name": "Cota de Malha Enferrujada",
+   "slot": "armor",
+   "levelReq": 10,
+   "basePower": 34
+  },
+  {
+   "id": "armor-25",
+   "name": "Peitoral de Bronze Antigo",
+   "slot": "armor",
+   "levelReq": 25,
+   "basePower": 107
+  },
+  {
+   "id": "armor-45",
+   "name": "Armadura de Escamas de Pedra",
+   "slot": "armor",
+   "levelReq": 45,
+   "basePower": 246
+  },
+  {
+   "id": "armor-65",
+   "name": "Couraça do Pico Congelado",
+   "slot": "armor",
+   "levelReq": 65,
+   "basePower": 459
+  },
+  {
+   "id": "helmet-1",
+   "name": "Capuz de Estopa",
+   "slot": "helmet",
+   "levelReq": 1,
+   "basePower": 6
+  },
+  {
+   "id": "helmet-10",
+   "name": "Elmo de Ferro Batido",
+   "slot": "helmet",
+   "levelReq": 10,
+   "basePower": 26
+  },
+  {
+   "id": "helmet-25",
+   "name": "Elmo de Aço Rúnico",
+   "slot": "helmet",
+   "levelReq": 25,
+   "basePower": 81
+  },
+  {
+   "id": "helmet-45",
+   "name": "Elmo do Guardião Ancião",
+   "slot": "helmet",
+   "levelReq": 45,
+   "basePower": 186
+  },
+  {
+   "id": "helmet-65",
+   "name": "Coroa de Gelo Eterno",
+   "slot": "helmet",
+   "levelReq": 65,
+   "basePower": 347
+  },
+  {
+   "id": "boots-1",
+   "name": "Sandálias Gastas",
+   "slot": "boots",
+   "levelReq": 1,
+   "basePower": 4
+  },
+  {
+   "id": "boots-10",
+   "name": "Botas de Couro Batido",
+   "slot": "boots",
+   "levelReq": 10,
+   "basePower": 19
+  },
+  {
+   "id": "boots-25",
+   "name": "Grevas de Ferro Pesado",
+   "slot": "boots",
+   "levelReq": 25,
+   "basePower": 58
+  },
+  {
+   "id": "boots-45",
+   "name": "Botas do Caçador Silencioso",
+   "slot": "boots",
+   "levelReq": 45,
+   "basePower": 135
+  },
+  {
+   "id": "boots-65",
+   "name": "Passos do Vazio Rúnico",
+   "slot": "boots",
+   "levelReq": 65,
+   "basePower": 252
+  },
+  {
+   "id": "amulet-1",
+   "name": "Amuleto de Pedra",
+   "slot": "amulet",
+   "levelReq": 1,
+   "basePower": 5
+  },
+  {
+   "id": "amulet-10",
+   "name": "Pingente de Osso",
+   "slot": "amulet",
+   "levelReq": 10,
+   "basePower": 22
+  },
+  {
+   "id": "amulet-25",
+   "name": "Medalhão de Cobre",
+   "slot": "amulet",
+   "levelReq": 25,
+   "basePower": 68
+  },
+  {
+   "id": "amulet-45",
+   "name": "Talismã das Profundezas",
+   "slot": "amulet",
+   "levelReq": 45,
+   "basePower": 156
+  },
+  {
+   "id": "amulet-65",
+   "name": "Colar da Aurora Eterna",
+   "slot": "amulet",
+   "levelReq": 65,
+   "basePower": 291
+  },
+  {
+   "id": "ring-1",
+   "name": "Anel de Corda",
+   "slot": "ring",
+   "levelReq": 1,
+   "basePower": 4
+  },
+  {
+   "id": "ring-10",
+   "name": "Anel de Latão",
+   "slot": "ring",
+   "levelReq": 10,
+   "basePower": 17
+  },
+  {
+   "id": "ring-25",
+   "name": "Anel de Prata Fendida",
+   "slot": "ring",
+   "levelReq": 25,
+   "basePower": 52
+  },
+  {
+   "id": "ring-45",
+   "name": "Selo do Império Esquecido",
+   "slot": "ring",
+   "levelReq": 45,
+   "basePower": 120
+  },
+  {
+   "id": "ring-65",
+   "name": "Anel do Vácuo Primal",
+   "slot": "ring",
+   "levelReq": 65,
+   "basePower": 224
+  }
+ ],
+ "affixes": [
+  {
+   "id": "voraz",
+   "name": "Voraz",
+   "stat": "dmgPct",
+   "minPct": 3,
+   "maxPct": 10
+  },
+  {
+   "id": "preciso",
+   "name": "Preciso",
+   "stat": "critChance",
+   "minPct": 1,
+   "maxPct": 4
+  },
+  {
+   "id": "fatal",
+   "name": "Fatal",
+   "stat": "critDmg",
+   "minPct": 5,
+   "maxPct": 20
+  },
+  {
+   "id": "vigoroso",
+   "name": "Vigoroso",
+   "stat": "hpPct",
+   "minPct": 4,
+   "maxPct": 12
+  },
+  {
+   "id": "prospero",
+   "name": "Próspero",
+   "stat": "goldPct",
+   "minPct": 3,
+   "maxPct": 12
+  },
+  {
+   "id": "iluminado",
+   "name": "Iluminado",
+   "stat": "xpPct",
+   "minPct": 3,
+   "maxPct": 10
+  },
+  {
+   "id": "agil",
+   "name": "Ágil",
+   "stat": "atkSpeedPct",
+   "minPct": 2,
+   "maxPct": 8
+  },
+  {
+   "id": "sortudo",
+   "name": "Sortudo",
+   "stat": "dropPct",
+   "minPct": 2,
+   "maxPct": 10
+  },
+  {
+   "id": "sagrado",
+   "name": "Sagrado",
+   "stat": "healPct",
+   "minPct": 4,
+   "maxPct": 15
+  },
+  {
+   "id": "resiliente",
+   "name": "Resiliente",
+   "stat": "defensePct",
+   "minPct": 3,
+   "maxPct": 10
+  }
+ ],
+ "vocations": [
+  {
+   "id": "guardiao",
+   "name": "Guardião",
+   "role": "tanque",
+   "baseHp": 240,
+   "baseDmg": 11,
+   "atkSpeed": 0.9,
+   "flavor": "Muralha intransponível do vale: espada, escudo e pura determinação.",
+   "skillName": "Bastião de Aço",
+   "skillDesc": "Provoca todas as criaturas e ganha +40% de defesa por 6s, absorvendo o dano da party."
+  },
+  {
+   "id": "cacador",
+   "name": "Caçador",
+   "role": "dano físico",
+   "baseHp": 150,
+   "baseDmg": 16,
+   "atkSpeed": 1.15,
+   "flavor": "Rastreador implacável de arco rúnico que nunca perde o alvo de vista.",
+   "skillName": "Tiro Certeiro",
+   "skillDesc": "Dispara uma flecha perfurante causando 250% de dano físico no alvo principal."
+  },
+  {
+   "id": "arcanista",
+   "name": "Arcanista",
+   "role": "dano mágico em área",
+   "baseHp": 125,
+   "baseDmg": 21,
+   "atkSpeed": 0.8,
+   "flavor": "Mestre das runas de fogo, gelo e raio que consome hordas inteiras.",
+   "skillName": "Chuva de Meteoros Rúnicos",
+   "skillDesc": "Invoca uma chuva de meteoros causando 180% de dano mágico em todos os inimigos."
+  },
+  {
+   "id": "xama",
+   "name": "Xamã",
+   "role": "suporte/cura",
+   "baseHp": 170,
+   "baseDmg": 12,
+   "atkSpeed": 1.0,
+   "flavor": "Canalizador dos espíritos do vale que restaura e fortalece a party.",
+   "skillName": "Bênção Ancestral",
+   "skillDesc": "Cura todos os aliados em 35% da vida máxima e concede +15% de velocidade por 5s."
+  }
+ ],
+ "dailyRewards": [
+  {
+   "day": 1,
+   "type": "gold",
+   "amount": 500
+  },
+  {
+   "day": 2,
+   "type": "material",
+   "amount": 15
+  },
+  {
+   "day": 3,
+   "type": "gold",
+   "amount": 800
+  },
+  {
+   "day": 4,
+   "type": "material",
+   "amount": 25
+  },
+  {
+   "day": 5,
+   "type": "gold",
+   "amount": 1200
+  },
+  {
+   "day": 6,
+   "type": "material",
+   "amount": 35
+  },
+  {
+   "day": 7,
+   "type": "runas",
+   "amount": 15
+  },
+  {
+   "day": 8,
+   "type": "gold",
+   "amount": 2500
+  },
+  {
+   "day": 9,
+   "type": "material",
+   "amount": 50
+  },
+  {
+   "day": 10,
+   "type": "gold",
+   "amount": 4000
+  },
+  {
+   "day": 11,
+   "type": "material",
+   "amount": 65
+  },
+  {
+   "day": 12,
+   "type": "gold",
+   "amount": 6000
+  },
+  {
+   "day": 13,
+   "type": "material",
+   "amount": 85
+  },
+  {
+   "day": 14,
+   "type": "runas",
+   "amount": 25
+  },
+  {
+   "day": 15,
+   "type": "gold",
+   "amount": 12000
+  },
+  {
+   "day": 16,
+   "type": "material",
+   "amount": 110
+  },
+  {
+   "day": 17,
+   "type": "gold",
+   "amount": 18000
+  },
+  {
+   "day": 18,
+   "type": "material",
+   "amount": 140
+  },
+  {
+   "day": 19,
+   "type": "gold",
+   "amount": 27000
+  },
+  {
+   "day": 20,
+   "type": "material",
+   "amount": 180
+  },
+  {
+   "day": 21,
+   "type": "runas",
+   "amount": 40
+  },
+  {
+   "day": 22,
+   "type": "gold",
+   "amount": 55000
+  },
+  {
+   "day": 23,
+   "type": "material",
+   "amount": 230
+  },
+  {
+   "day": 24,
+   "type": "gold",
+   "amount": 80000
+  },
+  {
+   "day": 25,
+   "type": "material",
+   "amount": 300
+  },
+  {
+   "day": 26,
+   "type": "gold",
+   "amount": 115000
+  },
+  {
+   "day": 27,
+   "type": "material",
+   "amount": 400
+  },
+  {
+   "day": 28,
+   "type": "gold",
+   "amount": 165000
+  },
+  {
+   "day": 29,
+   "type": "material",
+   "amount": 550
+  },
+  {
+   "day": 30,
+   "type": "item",
+   "amount": 1
+  }
+ ],
+ "missions": [
+  {
+   "id": "mission-01",
+   "text": "Derrote 250 criaturas em hunts.",
+   "target": 250,
+   "rewardGold": 5000
+  },
+  {
+   "id": "mission-02",
+   "text": "Derrote 600 criaturas em hunts.",
+   "target": 600,
+   "rewardGold": 11000
+  },
+  {
+   "id": "mission-03",
+   "text": "Vença 1 boss da fila diária.",
+   "target": 1,
+   "rewardGold": 4000
+  },
+  {
+   "id": "mission-04",
+   "text": "Vença 3 bosses da fila diária.",
+   "target": 3,
+   "rewardGold": 9000
+  },
+  {
+   "id": "mission-05",
+   "text": "Refine 1 equipamento.",
+   "target": 1,
+   "rewardGold": 3500
+  },
+  {
+   "id": "mission-06",
+   "text": "Refine 3 equipamentos.",
+   "target": 3,
+   "rewardGold": 8000
+  },
+  {
+   "id": "mission-07",
+   "text": "Venda 1 item no mercado.",
+   "target": 1,
+   "rewardGold": 3000
+  },
+  {
+   "id": "mission-08",
+   "text": "Compre 1 item ou material no mercado.",
+   "target": 1,
+   "rewardGold": 3000
+  },
+  {
+   "id": "mission-09",
+   "text": "Colete 40 materiais de hunt.",
+   "target": 40,
+   "rewardGold": 4500
+  },
+  {
+   "id": "mission-10",
+   "text": "Colete 5.000 de gold em hunts.",
+   "target": 5000,
+   "rewardGold": 2500
+  },
+  {
+   "id": "mission-11",
+   "text": "Liste 1 item no mercado por Runas.",
+   "target": 1,
+   "rewardGold": 5000
+  },
+  {
+   "id": "mission-12",
+   "text": "Complete 1 estágio de bestiário.",
+   "target": 1,
+   "rewardGold": 7000
+  }
+ ]
+}
