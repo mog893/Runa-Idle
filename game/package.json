@@ -7,8 +7,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "predev": "node -e \"const fs=require('fs');const p='public/assets/atlas.png';if(!fs.existsSync(p))fs.writeFileSync(p,Buffer.from(fs.readFileSync(p+'.b64','utf8'),'base64'))\"",
-    "prebuild": "node -e \"const fs=require('fs');const p='public/assets/atlas.png';if(!fs.existsSync(p))fs.writeFileSync(p,Buffer.from(fs.readFileSync(p+'.b64','utf8'),'base64'))\""
+    "predev": "node scripts/decode-atlas.mjs",
+    "prebuild": "node scripts/decode-atlas.mjs"
   },
   "devDependencies": {
     "typescript": "^5.6.0",
