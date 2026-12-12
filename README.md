@@ -38,14 +38,25 @@ calculados ao reabrir o jogo.
 - `tools/` — pipeline de extração de assets (não baixa a pasta inteira do Drive,
   só as sheets necessárias).
 
-## Status do MVP
+## Status — v2
 
-Implementado e verificado no navegador: criação de caçador, combate visível com
-sprites de Tibia, 6 hunts com bestiário, party desbloqueável (níveis 10/25/45),
-fila de bosses (10 cargas/dia, cooldown 20h) + boss diário, loot com raridades/
-afixos, refino sem quebra, mercado simulado local (comprar, vender, listar por
-gold/Runas com taxas), daily reward, missões, talentos, offline e save local.
+Vocações do Tibia (Knight, Paladin, Druid, Sorcerer), cada uma com 3 magias
+nomeadas como no Tibia (Exori, Exeta Res, Exevo Mas San, Avalanche,
+Exevo Gran Mas Vis...), mana + cooldown e auto-cast inteligente (cura abaixo
+de 60%, taunt, área em lure, UE em boss). Combate com lure de 2–4 criaturas,
+10 hunts (até o Abismo Demoníaco, nv 130), 10 bosses na fila, itens até o
+tier 130, e os sistemas Prey, Imbuement e Forge. Bestiário dá pontos que
+viram bônus passivo. Save do MVP migra automaticamente (vocações renomeadas).
+
+Também do MVP: party desbloqueável (níveis 10/25/45), fila de bosses
+(10 cargas/dia, cooldown 20h) + boss diário, loot com raridades/afixos,
+refino +1..+10 sem quebra, mercado simulado local (comprar, vender, listar
+por gold/Runas com taxas 8%/5%), daily reward, missões, talentos, offline
+generoso e save local.
+
+`runa-idle-jogar-offline.html` na raiz é o jogo inteiro num arquivo só
+(gerado por `game/scripts/make-standalone.mjs`), pra jogar sem servidor.
 
 Pendente: backend (contas, mercado real entre jogadores, chat, ranking),
 pagamento Pix/VIP de verdade (a loja é só vitrine nesta versão), clã, world
-boss, especializações de classe e prestígio (v2/v3 do design).
+boss, especializações de classe e prestígio (v3 do design).
